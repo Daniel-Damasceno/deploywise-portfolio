@@ -155,15 +155,15 @@ export function Hero({ className }: HeroProps) {
               </div>
               <div className="flex gap-4">
                 <span className="text-muted-foreground/40 select-none">02</span>
-                <span>&nbsp;&nbsp;name: <span className="text-emerald-400">&quot;ScaleUp&quot;</span>,</span>
+                <span>&nbsp;&nbsp;name: <span className="text-emerald-400">&quot;dr-jose-carlos&quot;</span>,</span>
               </div>
               <div className="flex gap-4">
                 <span className="text-muted-foreground/40 select-none">03</span>
-                <span>&nbsp;&nbsp;perf: <span className="text-emerald-400">&quot;99/100&quot;</span>,</span>
+                <span>&nbsp;&nbsp;lighthouse: <span className="text-emerald-400">&quot;100/98&quot;</span>,</span>
               </div>
               <div className="flex gap-4">
                 <span className="text-muted-foreground/40 select-none">04</span>
-                <span>&nbsp;&nbsp;uptime: <span className="text-emerald-400">&quot;99.9%&quot;</span>,</span>
+                <span>&nbsp;&nbsp;stack: <span className="text-emerald-400">&quot;Next.js + Vercel&quot;</span>,</span>
               </div>
               <div className="flex gap-4">
                 <span className="text-muted-foreground/40 select-none">05</span>

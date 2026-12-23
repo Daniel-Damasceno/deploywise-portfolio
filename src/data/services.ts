@@ -15,8 +15,8 @@ export const services: Service[] = [
     id: "sites-institucionais",
     tag: "#WEB_DEVELOPMENT",
     title: "Sites Institucionais",
-    description: "Landing pages de alta conversão e portais corporativos com SEO agressivo e design premium.",
-    features: ["UI/UX Exclusivo", "Performance Grade A"],
+    description: "Landing pages de alta conversão e portais corporativos com SEO técnico e design profissional.",
+    features: ["Design sob medida", "Alta performance"],
     icon: Monitor,
   },
   {
@@ -33,7 +33,7 @@ export const services: Service[] = [
     tag: "#DIGITAL_STRATEGY",
     title: "Social Media & Ads",
     description: "Gestão de presença digital focada em transformar seguidores em clientes através de dados.",
-    features: ["Copywriting Persuasivo", "Campanhas de Tráfego"],
+    features: ["Textos focados em conversão", "Campanhas de tráfego pago"],
     icon: Megaphone,
   },
 ];

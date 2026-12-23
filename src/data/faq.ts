@@ -13,12 +13,12 @@ export const faqItems: FaqItem[] = [
   {
     id: "manutencao",
     question: "Vocês trabalham com manutenção?",
-    answer: "Sim, oferecemos contratos de SLA com tempos de resposta garantidos e evolução contínua do produto para acompanhar as demandas do seu negócio.",
+    answer: "Sim. Oferecemos planos mensais de manutenção e suporte, com prazos de resposta combinados em contrato e evolução contínua do produto para acompanhar as demandas do seu negócio.",
   },
   {
     id: "suporte",
     question: "Como funciona o suporte pós-lançamento?",
-    answer: "Monitoramento 24/7 de uptime, correção de bugs prioritária e relatórios mensais de performance, garantindo que o sistema cresça com estabilidade.",
+    answer: "Depois do lançamento acompanhamos o funcionamento, corrigimos problemas com prioridade e enviamos relatórios mensais de desempenho, para que a solução cresça com estabilidade.",
   },
   {
     id: "investimento",

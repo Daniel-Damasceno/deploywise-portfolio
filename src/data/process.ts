@@ -18,11 +18,11 @@ export const processSteps: ProcessStep[] = [
   {
     id: "dev-qa",
     title: "Dev & QA",
-    description: "Engenharia robusta com testes rigorosos.",
+    description: "Desenvolvimento com revisão e testes a cada entrega.",
   },
   {
     id: "lancamento",
     title: "Lançamento",
-    description: "Deploy otimizado e acompanhamento pós.",
+    description: "Publicação otimizada e acompanhamento depois do lançamento.",
   },
 ];
