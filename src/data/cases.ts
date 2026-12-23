@@ -1,3 +1,5 @@
+import { WHATSAPP_URL } from "@/lib/constants";
+
 export interface CaseStudy {
   id: string;
   metric: string;
@@ -7,6 +9,8 @@ export interface CaseStudy {
   preview?: string;
   href?: string;
   comingSoon?: boolean;
+  /** Optional call to action shown in place of "Em breve" */
+  cta?: { label: string; href: string };
 }
 
 export const cases: CaseStudy[] = [
@@ -20,9 +24,11 @@ export const cases: CaseStudy[] = [
   },
   {
     id: "automacao-fiscal",
-    metric: "Em Validação",
-    title: "Projeto de Automação Fiscal",
-    description: "Sistema interno para automatizar rotinas fiscais e reduzir carga operacional.",
+    metric: "Programa Piloto",
+    title: "Automação para Escritórios de Contabilidade",
+    description:
+      "Cobrança de documentos e avisos de vencimento pelo WhatsApp, para reduzir a carga operacional da equipe. Estamos selecionando escritórios de Manaus para o piloto, com condições de fundador.",
     comingSoon: true,
+    cta: { label: "Quero participar do piloto", href: WHATSAPP_URL },
   },
 ];

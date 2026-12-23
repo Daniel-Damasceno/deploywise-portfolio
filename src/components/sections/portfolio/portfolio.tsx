@@ -17,7 +17,7 @@ interface PortfolioProps {
 
 /** Fake code lines shown in the "coming soon" terminal animation */
 const CODE_LINES = [
-  "$ git clone repo/automacao-fiscal",
+  "$ git clone repo/automacao-contabil",
   "$ npm install",
   "✓ Dependências instaladas",
   "$ npx prisma migrate dev",
@@ -305,6 +305,16 @@ function CaseCard({ caseStudy }: { caseStudy: (typeof cases)[number] }) {
               Ver case completo
               <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
             </Link>
+          ) : caseStudy.cta ? (
+            <a
+              href={caseStudy.cta.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-xs font-mono font-semibold text-primary hover:text-primary/80 transition-colors group/link"
+            >
+              {caseStudy.cta.label}
+              <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5" />
+            </a>
           ) : (
             <span className="text-xs font-mono text-muted-foreground/50">
               Em breve
