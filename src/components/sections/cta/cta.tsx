@@ -2,11 +2,11 @@
 
 import { useState } from "react";
 import { cn } from "@/lib/utils";
-import { Mail, Phone, Loader2 } from "lucide-react";
+import { Mail, Phone, Loader2, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { COMPANY_EMAIL, COMPANY_PHONE } from "@/lib/constants";
+import { COMPANY_EMAIL, COMPANY_PHONE, WHATSAPP_URL } from "@/lib/constants";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
@@ -73,6 +73,16 @@ export function Cta({ className }: CtaProps) {
             Agende uma conversa técnica com nossos especialistas e receba um diagnóstico gratuito da sua infraestrutura atual.
           </p>
           
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 mb-10 h-12 px-6 rounded-sm bg-[#25D366] text-black font-semibold hover:bg-[#25D366]/90 transition-colors"
+          >
+            <MessageCircle className="w-5 h-5" />
+            Falar no WhatsApp
+          </a>
+
           <div className="space-y-6">
             <div className="flex items-center gap-4">
               <div className="w-10 h-10 rounded-md bg-primary/10 flex items-center justify-center shrink-0">

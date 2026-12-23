@@ -4,6 +4,7 @@ import { Hero } from "@/components/sections/hero/hero";
 import { SocialProof } from "@/components/sections/social-proof/social-proof";
 import { ProblemStatement } from "@/components/sections/problem-statement/problem-statement";
 import { Services } from "@/components/sections/services/services";
+import { Accounting } from "@/components/sections/accounting/accounting";
 import { Process } from "@/components/sections/process/process";
 import { Portfolio } from "@/components/sections/portfolio/portfolio";
 
@@ -18,6 +19,7 @@ export default function Home() {
       <SocialProof />
       <ProblemStatement />
       <Services />
+      <Accounting />
       <Process />
       <Portfolio />
 
